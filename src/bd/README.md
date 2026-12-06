@@ -1,4 +1,4 @@
-# Banco de Dados — Arena de Jogos
+# Banco de Dados - Arena de Jogos
 
 A aplicação utiliza o Firebase Authentication para autenticação e o Cloud Firestore para armazenar os perfis, as pontuações, o histórico de partidas e as salas multiplayer.
 
