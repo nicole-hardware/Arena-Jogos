@@ -17,6 +17,15 @@
 
 - Will Machado
 
+## Acesso ao aplicativo
+
+O Arena de Jogos está disponível online por meio do Firebase Hosting,
+sem necessidade de instalação ou execução local.
+
+**[Acessar Arena de Jogos](https://arena-de-jogos-3dc76.web.app)**
+
+<img src="docs/img/qrcode-arena.png" width="200" alt="QR Code Arena de Jogos">
+
 ## Sobre o projeto
 
 Arena de Jogos é uma aplicação desenvolvida em React Native e Expo, com integração ao Firebase para autenticação de usuários, armazenamento de dados, histórico de partidas e classificação dos jogadores.
