@@ -258,3 +258,28 @@ As salas e os registros de resultados multiplayer são preservados. Essa preserv
 | Arquivos de exportação do Firestore | Cópia dos dados exportados do projeto |
 
 Os arquivos relacionados ao banco ficam em `SRC/bd/`. O esquema e as regras descrevem sua estrutura; os arquivos de exportação contêm os dados extraídos do Firestore.
+
+## Exportação do banco de dados
+
+A exportação dos dados do Cloud Firestore foi realizada em 06/12/2026, utilizando Node.js e Firebase Admin SDK.
+
+Os arquivos exportados estão disponíveis na pasta `exportacao/`, em formato JSON.
+
+| Coleção | Arquivo | Registros |
+| --- | --- | ---: |
+| Usuários | [usuarios.json](exportacao/usuarios.json) | 10 |
+| Partidas | [partidas.json](exportacao/partidas.json) | 81 |
+| Multiplayer | [multiplayer.json](exportacao/multiplayer.json) | 3 |
+| **Total** | | **94** |
+
+### Conteúdo das coleções
+
+- **Usuários:** informações dos jogadores, pontuação acumulada e quantidade de partidas.
+- **Partidas:** histórico dos jogos realizados, resultados, pontuações e datas.
+- **Multiplayer:** salas criadas, participantes, estado do tabuleiro, turnos e resultados.
+
+### Segurança
+
+A chave privada utilizada para a exportação não integra o repositório.
+
+Os arquivos JSON representam os registros do banco de dados na data da exportação. O aplicativo permanece conectado ao Cloud Firestore, realizando consultas e atualizações durante sua utilização.
