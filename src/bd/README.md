@@ -261,6 +261,14 @@ Os arquivos relacionados ao banco ficam em `SRC/bd/`. O esquema e as regras desc
 
 ## Exportação do banco de dados
 
+A exportação nativa do Cloud Firestore exige a ativação do plano Blaze, que possui faturamento vinculado ao Google Cloud.
+
+Como o projeto utiliza o plano gratuito Spark, optou-se pela exportação por meio de um script desenvolvido em JavaScript, utilizando Node.js e Firebase Admin SDK.
+
+Essa alternativa permitiu obter os registros reais das coleções em formato JSON, sem a necessidade de contratar um plano pago ou alterar a configuração de faturamento do projeto.
+
+A exportação foi realizada sem modificar os dados existentes ou interferir no funcionamento do aplicativo.
+
 A exportação dos dados do Cloud Firestore foi realizada em 06/12/2026, utilizando Node.js e Firebase Admin SDK.
 
 Os arquivos exportados estão disponíveis na pasta `exportacao/`, em formato JSON.
