@@ -19,12 +19,36 @@
 
 ## Acesso ao aplicativo
 
-O Arena de Jogos está disponível online por meio do Firebase Hosting,
-sem necessidade de instalação ou execução local.
+O Arena de Jogos está disponível em duas versões: aplicativo móvel, executado pelo Expo Go, e versão Web, hospedada no Firebase Hosting.
 
-**[Acessar Arena de Jogos](https://arena-de-jogos-3dc76.web.app)**
+| Expo Go | Versão Web |
+| :---: | :---: |
+| <img src="docs/img/qrcode-expo.png" width="220" alt="QR Code Expo Go"> | <img src="docs/img/qrcode-arena.png" width="220" alt="QR Code Versão Web"> |
+| Escaneie o QR Code utilizando o Expo Go. | Escaneie o QR Code utilizando a câmera do celular. |
+| [Acessar pelo Expo Snack](https://snack.expo.dev/@nicksantso/arena-jogos) | [Acessar pelo navegador](https://arena-de-jogos-3dc76.web.app) |
 
-<img src="docs/img/qrcode-arena.png" width="200" alt="QR Code Arena de Jogos">
+### Instruções de acesso
+
+**Expo Go**
+
+1. Instale o aplicativo Expo Go no dispositivo móvel.
+2. Escaneie o QR Code correspondente.
+3. Aguarde o carregamento da aplicação.
+4. Crie uma conta ou entre com uma conta existente.
+
+**Versão Web**
+
+1. Escaneie o QR Code ou acesse o link disponibilizado.
+2. Abra a aplicação no navegador.
+3. Crie uma conta ou entre com uma conta existente.
+
+### Disponibilidade e persistência dos dados
+
+As duas versões utilizam o mesmo banco de dados remoto, com autenticação pelo Firebase Authentication e armazenamento pelo Cloud Firestore.
+
+Dessa forma, os usuários podem acessar suas contas, consultar o histórico de partidas, acumular pontos e acompanhar o ranking independentemente da versão utilizada.
+
+O acesso não depende da execução de um servidor local ou de o computador dos desenvolvedores permanecer ligado.
 
 ## Sobre o projeto
 
