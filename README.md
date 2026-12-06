@@ -8,9 +8,9 @@
 
 ## Integrantes
 
-- Aline Maria de Miranda Pereira (petitvauxx@gmail.com)
-- Ellen Stefany da Silva (ellenstefany1109@gmail.com)
-- Nicole Cristina dos Santos (nicoleengsoft@gmail.com)
+- Aline Maria de Miranda Pereira (Alinemirandar - petitvauxx@gmail.com)
+- Ellen Stefany da Silva (EllenStefany - ellenstefany1109@gmail.com)
+- Nicole Cristina dos Santos (Nicole-Hardware - nicoleengsoft@gmail.com)
 
 
 ## Professor
