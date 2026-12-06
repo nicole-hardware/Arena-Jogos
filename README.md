@@ -19,13 +19,12 @@
 
 ## Acesso ao aplicativo
 
-O Arena de Jogos está disponível em duas versões: aplicativo móvel, executado pelo Expo Go, e versão Web, hospedada no Firebase Hosting.
 
-| Expo Go | Versão Web |
+| Expo Snack / Expo Go | Versão Web |
 | :---: | :---: |
-| <img src="docs/img/qrcode-expo.png" width="220" alt="QR Code Expo Go"> | <img src="docs/img/qrcode-arena.png" width="220" alt="QR Code Versão Web"> |
-| Escaneie o QR Code utilizando o Expo Go. | Escaneie o QR Code utilizando a câmera do celular. |
-| [Acessar pelo Expo Snack](https://snack.expo.dev/@nicksantso/arena-jogos) | [Acessar pelo navegador](https://arena-de-jogos-3dc76.web.app) |
+| <img src="docs/img/qrcode-expo.png" width="220"> | <img src="docs/img/qrcode-arena.png" width="220"> |
+| Escaneie pela câmera e abra o projeto no Expo Go. | Escaneie pela câmera e acesse pelo navegador. |
+| [Acessar Expo Snack](https://snack.expo.dev/@nicksantso/arena-jogos) | [Acessar versão Web](https://arena-de-jogos-3dc76.web.app) |
 
 ### Instruções de acesso
 
