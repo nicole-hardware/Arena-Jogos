@@ -1,0 +1,93 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function autenticado() { return request.auth != null; }
+    function meu(uid) { return autenticado() && request.auth.uid == uid; }
+    function ganhou(t, m) {
+      return (t[0]==m && t[1]==m && t[2]==m) || (t[3]==m && t[4]==m && t[5]==m)
+        || (t[6]==m && t[7]==m && t[8]==m) || (t[0]==m && t[3]==m && t[6]==m)
+        || (t[1]==m && t[4]==m && t[7]==m) || (t[2]==m && t[5]==m && t[8]==m)
+        || (t[0]==m && t[4]==m && t[8]==m) || (t[2]==m && t[4]==m && t[6]==m);
+    }
+    match /usuarios/{uid} {
+      allow read: if autenticado();
+      allow create: if meu(uid) && request.resource.data.pontos == 0 && request.resource.data.partidas == 0;
+      allow update: if meu(uid) && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['nome','pontos','partidas'])
+        && request.resource.data.pontos is int && request.resource.data.partidas is int
+        && request.resource.data.pontos >= resource.data.pontos
+        && request.resource.data.pontos <= resource.data.pontos + 80
+        && request.resource.data.partidas >= resource.data.partidas
+        && request.resource.data.partidas <= resource.data.partidas + 1;
+      allow delete: if meu(uid);
+    }
+    match /multiplayer/{id} {
+      function formato(d) {
+        return d.keys().hasAll(['xUid','xNome','oUid','oNome','tabuleiro','vez','estado','vencedor','ultima','criadoEm','atualizadoEm'])
+          && d.keys().hasOnly(['xUid','xNome','oUid','oNome','tabuleiro','vez','estado','vencedor','ultima','criadoEm','atualizadoEm'])
+          && d.xUid is string && d.oUid is string && d.xNome is string && d.oNome is string
+          && d.tabuleiro is list && d.tabuleiro.size() == 9 && d.tabuleiro.toSet().hasOnly(['.','X','O'])
+          && d.criadoEm is timestamp && d.atualizadoEm is timestamp;
+      }
+      function entrou(a,b) {
+        return a.estado == 'aguardando' && a.oUid == '' && request.auth.uid != a.xUid
+          && b.oUid == request.auth.uid && b.oNome.size() > 0 && b.estado == 'jogando'
+          && b.diff(a).affectedKeys().hasOnly(['oUid','oNome','estado','atualizadoEm']);
+      }
+      function celula(a,b,i,j,m) {
+        return i == j ? (a[i] == '.' && b[i] == m) : a[i] == b[i];
+      }
+      function jogou(a,b) {
+        let uid = request.auth.uid;
+        let m = uid == a.xUid ? 'X' : 'O';
+        let j = b.ultima;
+        let venceu = ganhou(b.tabuleiro,m);
+        let terminou = venceu || !b.tabuleiro.hasAny(['.']);
+        return a.estado == 'jogando' && a.vez == uid && (uid == a.xUid || uid == a.oUid)
+          && j is int && j >= 0 && j < 9
+          && celula(a.tabuleiro,b.tabuleiro,0,j,m) && celula(a.tabuleiro,b.tabuleiro,1,j,m)
+          && celula(a.tabuleiro,b.tabuleiro,2,j,m) && celula(a.tabuleiro,b.tabuleiro,3,j,m)
+          && celula(a.tabuleiro,b.tabuleiro,4,j,m) && celula(a.tabuleiro,b.tabuleiro,5,j,m)
+          && celula(a.tabuleiro,b.tabuleiro,6,j,m) && celula(a.tabuleiro,b.tabuleiro,7,j,m)
+          && celula(a.tabuleiro,b.tabuleiro,8,j,m)
+          && b.estado == (terminou ? 'finalizada' : 'jogando')
+          && b.vencedor == (venceu ? uid : '')
+          && b.vez == (terminou ? '' : (uid == a.xUid ? a.oUid : a.xUid))
+          && b.diff(a).affectedKeys().hasOnly(['tabuleiro','ultima','estado','vencedor','vez','atualizadoEm']);
+      }
+      // Quem conhece o código pode consultar o convite. A listagem exige participação.
+      allow get: if autenticado();
+      allow list: if autenticado() && (resource.data.xUid == request.auth.uid || resource.data.oUid == request.auth.uid);
+      allow create: if autenticado() && id.matches('[A-Z0-9]{8}') && formato(request.resource.data)
+        && request.resource.data.xUid == request.auth.uid && request.resource.data.xNome.size() > 0
+        && request.resource.data.oUid == '' && request.resource.data.oNome == ''
+        && request.resource.data.estado == 'aguardando' && request.resource.data.vez == request.auth.uid
+        && request.resource.data.vencedor == '' && request.resource.data.ultima == -1
+        && request.resource.data.tabuleiro == ['.','.','.','.','.','.','.','.','.'];
+      allow update: if autenticado() && formato(request.resource.data)
+        && (entrou(resource.data,request.resource.data) || jogou(resource.data,request.resource.data));
+      allow delete: if false;
+    }
+    match /partidas/{id} {
+      function reciboMultiplayer(d) {
+        let sala = get(/databases/$(database)/documents/multiplayer/$(d.salaId)).data;
+        let eu = request.auth.uid;
+        let antes = get(/databases/$(database)/documents/usuarios/$(eu)).data;
+        let depois = getAfter(/databases/$(database)/documents/usuarios/$(eu)).data;
+        return id == 'multi_' + d.salaId + '_' + eu
+          && d.jogo == 'Jogo da Velha Multiplayer' && sala.estado == 'finalizada'
+          && (sala.xUid == eu || sala.oUid == eu)
+          && d.pontos == (sala.vencedor == eu ? 50 : 0)
+          && depois.pontos == antes.pontos + d.pontos && depois.partidas == antes.partidas + 1;
+      }
+      // Permite consultar inclusive recibo inexistente antes do commit idempotente.
+      allow get: if autenticado() && (!exists(/databases/$(database)/documents/partidas/$(id)) || resource.data.uid == request.auth.uid);
+      allow list: if autenticado() && resource.data.uid == request.auth.uid;
+      allow create: if autenticado() && request.resource.data.uid == request.auth.uid
+        && request.resource.data.pontos is int && request.resource.data.pontos >= 0 && request.resource.data.pontos <= 80
+        && (('salaId' in request.resource.data) ? reciboMultiplayer(request.resource.data) : !id.matches('multi_.*'));
+      allow update: if false;
+      // Recibos multi ficam imutáveis, inclusive para impedir reaplicar uma vitória.
+      allow delete: if autenticado() && resource.data.uid == request.auth.uid && !('salaId' in resource.data);
+    }
+  }
+}
