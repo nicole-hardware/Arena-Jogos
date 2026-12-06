@@ -1,0 +1,74 @@
+[
+  {
+    "id": "sala_1",
+    "xUid": "usuario_1",
+    "oUid": "usuario_2",
+    "xNome": "usuario_1",
+    "oNome": "usuario_2",
+    "tabuleiro": [
+      ".",
+      "X",
+      ".",
+      "X",
+      ".",
+      "X",
+      "O",
+      "O",
+      "O"
+    ],
+    "vez": "",
+    "estado": "finalizada",
+    "vencedor": "usuario_2",
+    "ultima": 7,
+    "criadoEm": "2026-12-06T16:09:53.466Z",
+    "atualizadoEm": "2026-12-06T16:11:00.789Z"
+  },
+  {
+    "id": "sala_2",
+    "xUid": "usuario_1",
+    "oUid": "",
+    "xNome": "usuario_1",
+    "oNome": "",
+    "tabuleiro": [
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      ".",
+      "."
+    ],
+    "vez": "usuario_1",
+    "estado": "aguardando",
+    "vencedor": "",
+    "ultima": -1,
+    "criadoEm": "2026-12-06T15:47:54.294Z",
+    "atualizadoEm": "2026-12-06T15:47:54.294Z"
+  },
+  {
+    "id": "sala_3",
+    "xUid": "usuario_2",
+    "oUid": "usuario_1",
+    "xNome": "usuario_2",
+    "oNome": "usuario_1",
+    "tabuleiro": [
+      "O",
+      ".",
+      ".",
+      "O",
+      "X",
+      "X",
+      "O",
+      "X",
+      "."
+    ],
+    "vez": "",
+    "estado": "finalizada",
+    "vencedor": "usuario_1",
+    "ultima": 0,
+    "criadoEm": "2026-12-06T16:21:21.169Z",
+    "atualizadoEm": "2026-12-06T16:22:01.528Z"
+  }
+]

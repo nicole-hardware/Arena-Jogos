@@ -1,0 +1,650 @@
+[
+  {
+    "id": "partida_1",
+    "uid": "usuario_9",
+    "nome": "usuario_9",
+    "jogo": "Quiz",
+    "pontos": 20,
+    "data": "2026-12-05T16:48:32.962Z"
+  },
+  {
+    "id": "partida_2",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Quiz",
+    "pontos": 10,
+    "data": "2026-12-05T16:52:03.849Z"
+  },
+  {
+    "id": "partida_3",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:43:08.911Z"
+  },
+  {
+    "id": "partida_4",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-06T15:43:16.291Z"
+  },
+  {
+    "id": "partida_5",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:43:29.246Z"
+  },
+  {
+    "id": "partida_6",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:43:36.571Z"
+  },
+  {
+    "id": "partida_7",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:43:45.571Z"
+  },
+  {
+    "id": "partida_8",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:43:56.319Z"
+  },
+  {
+    "id": "partida_9",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:44:04.011Z"
+  },
+  {
+    "id": "partida_10",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:44:11.305Z"
+  },
+  {
+    "id": "partida_11",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:44:18.869Z"
+  },
+  {
+    "id": "partida_12",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:44:27.406Z"
+  },
+  {
+    "id": "partida_13",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:44:37.927Z"
+  },
+  {
+    "id": "partida_14",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:44:44.704Z"
+  },
+  {
+    "id": "partida_15",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:44:51.037Z"
+  },
+  {
+    "id": "partida_16",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:45:03.096Z"
+  },
+  {
+    "id": "partida_17",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:45:12.595Z"
+  },
+  {
+    "id": "partida_18",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Quiz",
+    "pontos": 0,
+    "data": "2026-12-06T15:47:00.604Z"
+  },
+  {
+    "id": "partida_19",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Quiz",
+    "pontos": 0,
+    "data": "2026-12-06T16:31:43.599Z"
+  },
+  {
+    "id": "partida_20",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Quiz",
+    "pontos": 60,
+    "data": "2026-12-06T16:32:31.291Z"
+  },
+  {
+    "id": "partida_21",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:32:48.203Z"
+  },
+  {
+    "id": "partida_22",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-06T16:32:54.745Z"
+  },
+  {
+    "id": "partida_23",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:33:02.569Z"
+  },
+  {
+    "id": "partida_24",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:33:10.671Z"
+  },
+  {
+    "id": "partida_25",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:33:18.917Z"
+  },
+  {
+    "id": "partida_26",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:33:28.763Z"
+  },
+  {
+    "id": "partida_27",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:33:40.624Z"
+  },
+  {
+    "id": "partida_28",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:33:48.073Z"
+  },
+  {
+    "id": "partida_29",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:33:56.569Z"
+  },
+  {
+    "id": "partida_30",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:34:05.021Z"
+  },
+  {
+    "id": "partida_31",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:34:17.077Z"
+  },
+  {
+    "id": "partida_32",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T16:34:24.939Z"
+  },
+  {
+    "id": "partida_33",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-06T16:34:30.767Z"
+  },
+  {
+    "id": "partida_34",
+    "uid": "usuario_7",
+    "nome": "usuario_7",
+    "jogo": "Pedra, Papel e Tesoura",
+    "pontos": 0,
+    "data": "2026-12-06T16:35:07.315Z"
+  },
+  {
+    "id": "partida_35",
+    "uid": "usuario_3",
+    "nome": "usuario_3",
+    "jogo": "Quiz",
+    "pontos": 0,
+    "data": "2026-12-06T16:37:14.292Z"
+  },
+  {
+    "id": "partida_36",
+    "uid": "usuario_3",
+    "nome": "usuario_3",
+    "jogo": "Quiz",
+    "pontos": 60,
+    "data": "2026-12-06T16:38:13.065Z"
+  },
+  {
+    "id": "partida_37",
+    "uid": "usuario_3",
+    "nome": "usuario_3",
+    "jogo": "Quiz",
+    "pontos": 80,
+    "data": "2026-12-06T16:38:54.787Z"
+  },
+  {
+    "id": "partida_38",
+    "uid": "usuario_6",
+    "nome": "usuario_6",
+    "jogo": "Quiz",
+    "pontos": 0,
+    "data": "2026-12-06T16:58:51.824Z"
+  },
+  {
+    "id": "partida_39",
+    "uid": "usuario_6",
+    "nome": "usuario_6",
+    "jogo": "Pedra, Papel e Tesoura",
+    "pontos": 40,
+    "data": "2026-12-06T17:20:13.334Z"
+  },
+  {
+    "id": "partida_40",
+    "uid": "usuario_6",
+    "nome": "usuario_6",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T17:24:21.410Z"
+  },
+  {
+    "id": "partida_41",
+    "uid": "usuario_6",
+    "nome": "usuario_6",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T17:24:31.981Z"
+  },
+  {
+    "id": "partida_42",
+    "uid": "usuario_6",
+    "nome": "usuario_6",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T17:24:41.803Z"
+  },
+  {
+    "id": "partida_43",
+    "uid": "usuario_10",
+    "nome": "usuario_10",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T14:41:43.306Z"
+  },
+  {
+    "id": "partida_44",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Quiz",
+    "pontos": 30,
+    "data": "2026-12-05T16:51:48.857Z"
+  },
+  {
+    "id": "partida_45",
+    "uid": "usuario_10",
+    "nome": "usuario_10",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T14:41:29.193Z"
+  },
+  {
+    "id": "partida_46",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 10,
+    "data": "2026-12-05T16:49:53.025Z"
+  },
+  {
+    "id": "partida_47",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-06T15:05:11.158Z"
+  },
+  {
+    "id": "partida_48",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Quiz",
+    "pontos": 10,
+    "data": "2026-12-05T16:51:55.817Z"
+  },
+  {
+    "id": "partida_49",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Pedra, Papel e Tesoura",
+    "pontos": 30,
+    "data": "2026-12-05T16:51:30.761Z"
+  },
+  {
+    "id": "partida_50",
+    "uid": "usuario_9",
+    "nome": "usuario_9",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T16:47:28.034Z"
+  },
+  {
+    "id": "partida_51",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 10,
+    "data": "2026-12-05T16:49:24.089Z"
+  },
+  {
+    "id": "partida_52",
+    "uid": "usuario_10",
+    "nome": "usuario_10",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T14:40:57.201Z"
+  },
+  {
+    "id": "partida_53",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:05:03.049Z"
+  },
+  {
+    "id": "partida_54",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T16:51:14.913Z"
+  },
+  {
+    "id": "partida_55",
+    "uid": "usuario_9",
+    "nome": "usuario_9",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-05T16:47:35.809Z"
+  },
+  {
+    "id": "partida_56",
+    "uid": "usuario_9",
+    "nome": "usuario_9",
+    "jogo": "Jogo da Velha",
+    "pontos": 10,
+    "data": "2026-12-05T16:47:54.377Z"
+  },
+  {
+    "id": "partida_57",
+    "uid": "usuario_9",
+    "nome": "usuario_9",
+    "jogo": "Quiz",
+    "pontos": 0,
+    "data": "2026-12-05T16:48:44.378Z"
+  },
+  {
+    "id": "partida_58",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-06T15:04:56.666Z"
+  },
+  {
+    "id": "partida_59",
+    "uid": "usuario_9",
+    "nome": "usuario_9",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-05T16:47:17.203Z"
+  },
+  {
+    "id": "partida_60",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Pedra, Papel e Tesoura",
+    "pontos": 20,
+    "data": "2026-12-05T16:51:24.001Z"
+  },
+  {
+    "id": "partida_61",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-05T16:49:36.417Z"
+  },
+  {
+    "id": "partida_62",
+    "uid": "usuario_10",
+    "nome": "usuario_10",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T14:40:09.649Z"
+  },
+  {
+    "id": "partida_63",
+    "uid": "usuario_9",
+    "nome": "usuario_9",
+    "jogo": "Pedra, Papel e Tesoura",
+    "pontos": 30,
+    "data": "2026-12-05T16:48:17.009Z"
+  },
+  {
+    "id": "partida_64",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-06T15:04:49.760Z"
+  },
+  {
+    "id": "partida_65",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 10,
+    "data": "2026-12-05T16:50:00.137Z"
+  },
+  {
+    "id": "partida_66",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T16:50:27.793Z"
+  },
+  {
+    "id": "partida_67",
+    "uid": "usuario_9",
+    "nome": "usuario_9",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-05T16:48:02.945Z"
+  },
+  {
+    "id": "partida_68",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 10,
+    "data": "2026-12-05T16:49:29.753Z"
+  },
+  {
+    "id": "partida_69",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Quiz",
+    "pontos": 50,
+    "data": "2026-12-06T15:04:41.687Z"
+  },
+  {
+    "id": "partida_70",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T16:50:42.681Z"
+  },
+  {
+    "id": "partida_71",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha Multiplayer",
+    "pontos": 0,
+    "data": "2026-12-06T16:11:02.781Z"
+  },
+  {
+    "id": "partida_72",
+    "uid": "usuario_2",
+    "nome": "usuario_2",
+    "jogo": "Jogo da Velha Multiplayer",
+    "pontos": 50,
+    "data": "2026-12-06T16:11:00.872Z"
+  },
+  {
+    "id": "partida_73",
+    "uid": "usuario_1",
+    "nome": "usuario_1",
+    "jogo": "Jogo da Velha Multiplayer",
+    "pontos": 50,
+    "data": "2026-12-06T16:22:01.680Z"
+  },
+  {
+    "id": "partida_74",
+    "uid": "usuario_2",
+    "nome": "usuario_2",
+    "jogo": "Jogo da Velha Multiplayer",
+    "pontos": 0,
+    "data": "2026-12-06T16:22:03.319Z"
+  },
+  {
+    "id": "partida_75",
+    "uid": "usuario_10",
+    "nome": "usuario_10",
+    "jogo": "Quiz",
+    "pontos": 50,
+    "data": "2026-12-05T14:39:59.441Z"
+  },
+  {
+    "id": "partida_76",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Quiz",
+    "pontos": 10,
+    "data": "2026-12-05T16:51:43.834Z"
+  },
+  {
+    "id": "partida_77",
+    "uid": "usuario_10",
+    "nome": "usuario_10",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T14:41:13.025Z"
+  },
+  {
+    "id": "partida_78",
+    "uid": "usuario_9",
+    "nome": "usuario_9",
+    "jogo": "Jogo da Velha",
+    "pontos": 10,
+    "data": "2026-12-05T16:47:45.329Z"
+  },
+  {
+    "id": "partida_79",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 0,
+    "data": "2026-12-05T16:49:17.897Z"
+  },
+  {
+    "id": "partida_80",
+    "uid": "usuario_10",
+    "nome": "usuario_10",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T14:40:18.633Z"
+  },
+  {
+    "id": "partida_81",
+    "uid": "usuario_5",
+    "nome": "usuario_5",
+    "jogo": "Jogo da Velha",
+    "pontos": 30,
+    "data": "2026-12-05T16:49:44.121Z"
+  }
+]

@@ -1,0 +1,82 @@
+[
+  {
+    "id": "usuario_1",
+    "nome": "usuario_1",
+    "email": "anonimizado",
+    "pontos": 190,
+    "partidas": 23,
+    "criadoEm": "2026-12-06T15:03:57.591Z"
+  },
+  {
+    "id": "usuario_2",
+    "nome": "usuario_2",
+    "email": "anonimizado",
+    "pontos": 50,
+    "partidas": 2,
+    "criadoEm": "2026-12-06T16:10:20.431Z"
+  },
+  {
+    "id": "usuario_3",
+    "nome": "usuario_3",
+    "email": "anonimizado",
+    "pontos": 140,
+    "partidas": 3,
+    "criadoEm": "2026-12-06T16:36:01.094Z"
+  },
+  {
+    "id": "usuario_4",
+    "nome": "usuario_4",
+    "email": "anonimizado",
+    "pontos": 0,
+    "partidas": 0,
+    "criadoEm": "2026-12-06T17:32:28.694Z"
+  },
+  {
+    "id": "usuario_5",
+    "nome": "usuario_5",
+    "email": "anonimizado",
+    "pontos": 270,
+    "partidas": 16,
+    "criadoEm": "2026-12-05T14:32:02.571Z"
+  },
+  {
+    "id": "usuario_6",
+    "nome": "usuario_6",
+    "email": "anonimizado",
+    "pontos": 40,
+    "partidas": 5,
+    "criadoEm": "2026-12-06T16:56:00.899Z"
+  },
+  {
+    "id": "usuario_7",
+    "nome": "usuario_7",
+    "email": "anonimizado",
+    "pontos": 120,
+    "partidas": 16,
+    "criadoEm": "2026-12-06T16:30:14.705Z"
+  },
+  {
+    "id": "usuario_8",
+    "nome": "usuario_8",
+    "email": "anonimizado",
+    "pontos": 0,
+    "partidas": 0,
+    "criadoEm": "2026-12-06T18:11:02.282Z"
+  },
+  {
+    "id": "usuario_9",
+    "nome": "usuario_9",
+    "email": "anonimizado",
+    "pontos": 100,
+    "partidas": 9,
+    "criadoEm": "2026-12-05T14:35:49.953Z"
+  },
+  {
+    "id": "usuario_10",
+    "nome": "usuario_10",
+    "email": "anonimizado",
+    "pontos": 230,
+    "partidas": 7,
+    "criadoEm": "2026-12-05T14:37:55.300Z"
+  }
+]
