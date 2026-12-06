@@ -38,6 +38,36 @@ Os usuários podem acumular pontos, acompanhar seu desempenho, consultar o hist�
 - Firebase Authentication
 - Cloud Firestore
 
+## Execução do aplicativo
+
+Para executar o projeto, é necessário ter o Node.js instalado
+e o Expo Go compatível com o SDK 54.
+
+No terminal, dentro da pasta `src`, execute:
+
+```bash
+npm install
+npx expo start
+```
+
+Escaneie o QR Code apresentado no terminal utilizando o Expo Go.
+
+## Banco de dados
+
+O aplicativo utiliza o Cloud Firestore para armazenamento
+dos usuários, histórico de partidas, pontuações e salas multiplayer.
+
+- [Documentação do banco de dados](src/bd/README.md)
+- [Arquivos exportados do Firestore](src/bd/exportacao/)
+- [Regras de segurança](src/bd/firestore.rules)
+
+## Evidências de funcionamento
+
+As imagens das telas e dos testes realizados estão disponíveis
+na pasta de documentação.
+
+- [Imagens e evidências](docs/img/)
+
 # Documentação
 
 [Documentação do projeto](docs/README.md)
