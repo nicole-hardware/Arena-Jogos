@@ -21,5 +21,5 @@ A apresentação demonstra o processo de desenvolvimento do aplicativo Arena de 
 
 O vídeo apresenta o funcionamento do aplicativo e suas principais funcionalidades.
 
-▶️ **[Assistir ao vídeo de demonstração](Arenadejogos.mp4)**
+▶️ **[Assistir ao vídeo de demonstração](Arena_de_jogos.mp4)**
 
