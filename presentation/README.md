@@ -20,3 +20,4 @@ A apresentação demonstra o processo de desenvolvimento do aplicativo Arena de 
 ## Vídeo de demonstração
 
 O vídeo apresenta o funcionamento do aplicativo e suas principais funcionalidades.
+
